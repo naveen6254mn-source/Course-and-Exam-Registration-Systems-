@@ -1,7 +1,7 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
+# Reg No:212225230197
+# Name:NAVEEN M
 # Date:
 
 
@@ -41,6 +41,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="977" height="882" alt="image" src="https://github.com/user-attachments/assets/eb08479c-e93a-4f81-87ef-a9efd88669fe" />
 
 
 
